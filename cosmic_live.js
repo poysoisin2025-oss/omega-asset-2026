@@ -1,0 +1,1 @@
+window.COSMIC_LIVE = {"utc": "2026-12-30T23:29:51.298152+00:00", "jd": 2461405.479066, "gmst": 6.1253, "entropy": 103.350082, "harmonic": 308, "backups": 0, "latest": "None", "merkle": "aa4643394e0e09a4772d58b5fc7468ef205a1d738aff50e83ad7a73b152ab677", "us": 156869.23};
