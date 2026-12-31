@@ -1,1 +1,1 @@
-window.COSMIC_LIVE = {"utc": "2026-12-31T03:00:00.826568+00:00", "jd": 2461405.62501, "gmst": 9.6375, "entropy": 103.350082, "harmonic": 308, "backups": 0, "latest": "None", "merkle": "76f0156ed3349ee6201235136f8f0f9141432b0fbaf58fa8b1ff9b47775158b2", "us": 40991.08};
+window.COSMIC_LIVE = {"utc": "2026-12-31T04:00:00.829390+00:00", "jd": 2461405.666676, "gmst": 10.6403, "entropy": 103.350082, "harmonic": 308, "backups": 0, "latest": "None", "merkle": "784d9b37d67ea506f1ffe24f4827699322a14eb0f71b76c687c7a0bee3939cce", "us": 159877.85};
